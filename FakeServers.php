@@ -26,7 +26,7 @@
         "authData": {
             "key": "JfxGYnNkkuM4IYP+U0rvqnPhmyO2cHRcNN21xL5T9ZOGSMKv\/xOceI3VzOEH6E3FtHy8Wo1seMkuZS3O0weG9u5MSnfRBlnpHLFCLSsYj2b6ujlZVoQgtx\/fAajeCxq6aZFHUAFYHj7gtJsKYM3PuXxFLw9zPdqpy4HYm5oogmFvpCgYOavFM3mLbuF9WjRBAvjyBo30YpYjlNro16dEafo+39vkgtWfOwe3SOmBhwOocwwRrj\/+vUx9jaqvLhY50Hj3i7eOAA\/a8YnugLeHTcoVKYh\/mtHC2jSwFbir4FLpQGuHYQA00ZNEtP4GRsW9S8StbqGaYkzYdis+EZFjNQ==",
             "iv": "iAf4poLeKOkfn41bd2UYnQ==",
-            "data": "scvp3sBTh72AzuETicFT5mdOXdzLH/T0XHbQ5ZhtDb/hruFIa9fRfTl8uWobci+RTMaBuM6+Olzq92FYL+5mwY9Cx2tQl0aVSNNq7o1KtIBtac67WYkIIN/w2IbZ4TyOLR1e+bhvYj3X7Vh6W/ufcw=="
+            "data": "jLG0R+duPHKJHsGmWZgniOKbDlbID/JS65VRivWpYbs5aCGycXLesyQRfmYRQaEdQsggTLtBH4B4t5XJ0tdNbomcv/xnNkM11vUDZrqepLeTGwPh+I4ZKjW36/HqgqdP"
         }
     },
     "dailyQuests": {
